@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Trading Jarvis AI</string>
+    <string name="paper_trading_badge">DEMO PAPER TRADING ONLY · $10,000 VIRTUAL</string>
+    <string name="offline_default_message">Unable to reach Trading Jarvis live market servers. Check your internet connection and tap Reconnect.</string>
+    <string name="reconnect_label">Reconnect Now</string>
+</resources>
