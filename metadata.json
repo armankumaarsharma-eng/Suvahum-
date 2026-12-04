@@ -1,0 +1,6 @@
+{
+  "name": "Trading Jarvis AI",
+  "description": "Institutional multi-market AI paper trading platform featuring eight specialized analysis agents, central Master AI synthesis, interactive technical charts, GEX options heatmaps, risk management guardrails, and a $10,000 simulated trading engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
